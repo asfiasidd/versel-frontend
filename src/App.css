@@ -1,0 +1,140 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.App {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 500px;
+}
+
+.App h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #fcb69f;
+  border-radius: 5px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #ff7e5f;
+  box-shadow: 0 0 5px rgba(255, 126, 95, 0.5);
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #ff7e5f;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #e6674b;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 7px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li button {
+  margin-left: 5px;
+  background-color: #fb5d35;
+}
+
+li button:hover {
+  background-color: #ff8363;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  margin-bottom: 10px;
+  background-color: transparent;
+  border: 2px solid #ff7e5f;
+  color: #ff7e5f;
+ padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s; 
+  border-radius: 15px;
+  
+}
+.toggle-btn:hover {
+  background-color: #ff7e5f;
+  color: white;
+}
+
+/* DARK MODE STYLES */
+.App.dark {
+  background-color: #2d2d2d;
+  color: #f0f0f0;
+}
+
+.App.dark h1 {
+  color: #f0f0f0;
+}
+
+.App.dark input[type="text"] {
+  background-color: #444;
+  border: 2px solid #888;
+  color: white;
+}
+
+.App.dark input[type="text"]:focus {
+  border-color: #ff7e5f;
+  box-shadow: 0 0 5px rgba(255, 126, 95, 0.5);
+}
+
+.App.dark li {
+  background-color: #3a3a3a;
+  color: white;
+}
+
+.App.dark button {
+  background-color: #ff7e5f;
+}
+
+.App.dark li button {
+  background-color: #fb5d35;
+}
